@@ -1,0 +1,53 @@
+1
+00:00:01,000 --> 00:00:04,500
+Bienvenidos a esta demostración
+de subtítulos en formato SRT.dtgbgb
+
+2
+00:00:05,200 --> 00:00:09,000
+Este formato es ampliamente usado
+en películas y series de televisión.
+
+3
+00:00:09,800 --> 00:00:13,200
+Cada bloque tiene: número de secuencia,
+marcas de tiempo y texto del diálogo.
+
+4
+00:00:14,000 --> 00:00:17,500
+Los tiempos se expresan como:
+HH:MM:SS,milisegundos
+
+5
+00:00:18,300 --> 00:00:22,000
+Es posible usar etiquetas básicas
+como <i>cursiva</i> y <b>negrita</b>.
+
+6
+00:00:23,000 --> 00:00:27,400
+Los subtítulos pueden tener
+múltiples líneas de texto.
+
+7
+00:00:28,100 --> 00:00:32,000
+Esta aplicación permite editar
+tiempos, texto y ordenar entradas.
+
+8
+00:00:33,000 --> 00:00:37,800
+También es posible desplazar todos
+los tiempos en bloque (sincronización).
+
+9
+00:00:39,000 --> 00:00:43,200
+Y validar el archivo completo
+para detectar solapamientos o errores.
+
+10
+00:00:44,500 --> 00:00:48,000
+¡Fin de la demostración!
+Gracias por usar UnstructuredManager.
+
+11
+00:00:48,500 --> 00:00:51,500
+Nuevo subtítulo

@@ -1,0 +1,95 @@
+1
+00:00:02,000 --> 00:00:06,500
+Buenas tardes a todos.
+Hoy hablaremos sobre procesamiento de archivos.
+
+2
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+3
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+4
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+5
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+6
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+7
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+8
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+9
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+10
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+11
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+12
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+13
+00:00:07,000 --> 00:00:10,000
+Nuevo subtítulo
+
+14
+00:00:07,200 --> 00:00:12,000
+Los archivos no estructurados representan
+más del 80% de los datos empresariales.
+
+15
+00:00:13,000 --> 00:00:17,800
+Entre ellos se encuentran documentos de texto,
+imágenes, videos y archivos de audio.
+
+16
+00:00:18,500 --> 00:00:23,200
+El formato SRT —SubRip Subtitle— es
+un estándar de facto para subtítulos.
+
+17
+00:00:24,000 --> 00:00:28,500
+Su estructura simple lo hace ideal
+para aprender procesamiento de texto.
+
+18
+00:00:30,000 --> 00:00:35,000
+El formato RTF —Rich Text Format—
+fue creado por Microsoft en 1987.
+
+19
+00:00:35,800 --> 00:00:40,200
+Permite guardar formato de texto
+de forma independiente al sistema operativo.
+
+20
+00:00:41,000 --> 00:00:45,500
+Ambos formatos son legibles como texto plano,
+lo que facilita su procesamiento.
+
+21
+00:00:46,000 --> 00:00:49,000
+Nuevo subtítulo
+
+22
+00:00:46,000 --> 00:00:49,000
+Nuevo subtítulo

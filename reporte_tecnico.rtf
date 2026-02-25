@@ -1,0 +1,47 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0\froman\fcharset0 Times New Roman;}{\f1\fswiss\fcharset0 Arial;}{\f2\fmodern\fcharset0 Courier New;}}
+{\colortbl;\red0\green0\blue0;\red30\green80\blue150;\red150\green30\blue30;\red240\green245\blue255;}
+\widowctrl\wpaper15840\wpaperw12240\margl1800\margr1800\margt1440\margb1440
+
+\pard\qc\sb240\sa120
+{\f1\fs40\b\cf2 Reporte T\'e9cnico}\par
+{\f1\fs24\i Procesamiento de Archivos No Estructurados}\par
+
+\pard\sb360\sa120
+{\f1\fs28\b\cf2 1. Introducci\'f3n}\par
+
+\pard\sb120\sa120
+{\f1\fs22 Este reporte describe los formatos de archivo }\
+{\f1\fs22\b RTF}{\f1\fs22  y }{\f1\fs22\b SRT}{\f1\fs22  y sus caracter\'edsticas principales desde el punto de vista del procesamiento de datos.}\par
+
+\pard\sb240\sa120
+{\f1\fs28\b\cf2 2. Formato RTF}\par
+
+\pard\sb120\sa120
+{\f1\fs22 El formato }{\f1\fs22\b Rich Text Format (RTF)}{\f1\fs22  fue desarrollado por Microsoft en }{\f1\fs22\b 1987}{\f1\fs22 . Sus caracter\'edsticas principales son:}\par
+
+\pard\li720\sb60\sa60
+{\f2\fs20\cf3 \u8226?\tab }{\f1\fs22 Portabilidad entre sistemas operativos y aplicaciones.}\par
+{\f2\fs20\cf3 \u8226?\tab }{\f1\fs22 Soporte para fuentes, colores, tama\'f1os y alineaci\'f3n.}\par
+{\f2\fs20\cf3 \u8226?\tab }{\f1\fs22 Formato de texto plano con secuencias de control.}\par
+{\f2\fs20\cf3 \u8226?\tab }{\f1\fs22 Compatible con Microsoft Word, LibreOffice y otros.}\par
+
+\pard\sb240\sa120
+{\f1\fs28\b\cf2 3. Formato SRT}\par
+
+\pard\sb120\sa120
+{\f1\fs22 El formato }{\f1\fs22\b SubRip Subtitle (SRT)}{\f1\fs22  es est\'e1ndar de facto para subt\'edtulos. Su estructura es:}\par
+
+\pard\li720\sb60\sa60
+{\f2\fs20 N\'famero de secuencia (entero)}\par
+{\f2\fs20 HH:MM:SS,mmm --> HH:MM:SS,mmm}\par
+{\f2\fs20 Texto del di\'e1logo (una o m\'e1s l\'edneas)}\par
+{\f2\fs20 [l\'ednea en blanco]}\par
+
+\pard\sb240\sa120
+{\f1\fs28\b\cf2 4. Conclusiones}\par
+
+\pard\sb120\sa120
+{\f1\fs22 Ambos formatos son }\
+{\f1\fs22\b legibles como texto plano}{\f1\fs22 , lo que simplifica su procesamiento mediante herramientas est\'e1ndar de .NET. El manejo nativo de RTF mediante }{\f2\fs20 RichTextBox}{\f1\fs22  y el parser personalizado de SRT permiten una implementaci\'f3n eficiente sin dependencias externas.}\par
+}
